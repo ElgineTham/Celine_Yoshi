@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celine's Yoshi 💚</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <div class="level-up-overlay" id="levelUpOverlay" aria-live="polite" aria-hidden="true">
+    <div class="level-up-label">Friendship Level Up!</div>
+  </div>
+
+  <header class="header">
+    <h1>Your "Elgine-made" Yoshi</h1>
+    <p class="subtitle">I might be animated, but I'm most certainly real 💚</p>
+  </header>
+
+  <main class="main">
+    <section class="yoshi-area">
+      <div class="speech-bubble" id="speechBubble" aria-live="polite">
+        <span id="yoshiMessage">Yoshi! *wiggles*</span>
+      </div>
+
+      <div class="yoshi-container" id="yoshiContainer">
+        <img
+          src="yoshi.png"
+          alt="Yoshi from Super Mario Bros"
+          class="yoshi yoshi-img"
+          id="yoshi"
+          width="120"
+          height="140"
+          onerror="this.onerror=null; this.src='yoshi.svg';"
+        />
+      </div>
+
+      <div class="friendship-level-wrap">
+        <span class="friendship-label">Friendship level</span>
+        <span class="friendship-value" id="friendshipLevel">1</span>
+        <span class="friendship-hint" id="friendshipHint">The higher the level, the closer we are!</span>
+      </div>
+      <div class="happiness-bar-wrap">
+        <span class="happiness-label">Happiness</span>
+        <div class="happiness-bar">
+          <div class="happiness-fill" id="happinessFill"></div>
+        </div>
+        <span class="happiness-value" id="happinessValue">50%</span>
+      </div>
+    </section>
+
+    <section class="actions">
+      <h2>Ask Yoshi</h2>
+      <div class="button-row">
+        <button type="button" class="btn btn-ask" id="btnHowFeel">How do you feel today?</button>
+        <button type="button" class="btn btn-ask" id="btnWhatEat">What would you like to eat?</button>
+      </div>
+
+      <h2>Feed Yoshi</h2>
+      <div class="feed-ready-wrap" id="feedReadyWrap" aria-live="polite">
+        <span id="feedReadyLabel">I'm hungry now, NOM NOM PLEASE!</span>
+      </div>
+      <div class="food-choices">
+        <button type="button" class="food-btn" id="feedRed" title="Red mushroom">
+          <img src="red-mushroom.png" alt="" class="food-icon-img" width="48" height="48" />
+          <span>Red Mushroom</span>
+        </button>
+        <button type="button" class="food-btn" id="feedGreen" title="Green mushroom">
+          <img src="green-mushroom.png" alt="" class="food-icon-img" width="48" height="48" />
+          <span>Green Mushroom</span>
+        </button>
+        <button type="button" class="food-btn" id="feedGoomba" title="Goomba">
+          <img src="gamba.png" alt="" class="food-icon-img" width="48" height="48" />
+          <span>Goomba</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with 💚 for you — your very own Yoshi, forever.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
